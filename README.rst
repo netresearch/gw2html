@@ -72,4 +72,4 @@ Author
 `Christian Weiske`__, `Netresearch GmbH & Co. KG`__
 
 __ mailto:christian.weiske@lufox.de
-__ https://www.lufox.de/
+__ http://www.netresearch.de/
